@@ -1,0 +1,4282 @@
+{
+  "passed": true,
+  "seed": 1070961,
+  "tolerance": 3e-09,
+  "method": "Rational finite generators; explicit long-double Poisson uniformization and scaling/squaring; no simulation",
+  "versions": {
+    "numpy": "2.4.3",
+    "scipy": "1.17.1",
+    "networkx": "3.6.1"
+  },
+  "exact": {
+    "counts": {
+      "local_energy_forms": 3683,
+      "stationary_covariance_entries": 2001,
+      "rational_time_zero_cases": 5050
+    },
+    "sharp_variance_ratio": "2",
+    "positive_label_covariance": "21/25",
+    "random_initial_mixture": {
+      "n": 4,
+      "k": 4,
+      "variance": 4,
+      "twice_sum_marginal_variances": 2
+    }
+  },
+  "negative_controls": [
+    {
+      "t": 0.0,
+      "dip": 0.5,
+      "drw": 0.75,
+      "false_lower_domination_gap": 0.25
+    },
+    {
+      "t": 0.01,
+      "dip": 0.4900993366533777,
+      "drw": 0.7302966964414586,
+      "false_lower_domination_gap": 0.24019735978808088
+    },
+    {
+      "t": 0.2,
+      "dip": 0.33516002301781966,
+      "drw": 0.44749226404712505,
+      "false_lower_domination_gap": 0.11233224102930539
+    },
+    {
+      "t": 1.0,
+      "dip": 0.06766764161830635,
+      "drw": 0.07224655134048986,
+      "false_lower_domination_gap": 0.0045789097221835134
+    },
+    {
+      "t": 5.0,
+      "dip": 2.269996488124537e-05,
+      "drw": 2.270048016843329e-05,
+      "false_lower_domination_gap": 5.152871879188226e-10
+    }
+  ],
+  "counts": {
+    "exact_generator_intertwining_entries": 407662,
+    "dynamic_covariance_matrices": 145568,
+    "profile_cases": 184800
+  },
+  "minima": {
+    "kernel_probability": {
+      "value": 0.0,
+      "case": {
+        "graph": "atlas_2",
+        "n": 2,
+        "k": 1,
+        "t": 0.0
+      }
+    },
+    "walk_probability": {
+      "value": 0.0,
+      "case": {
+        "graph": "atlas_2",
+        "n": 2,
+        "k": 1,
+        "t": 0.0
+      }
+    },
+    "dynamic_variance_PSD": {
+      "value": -2.2300148659048532e-11,
+      "case": {
+        "graph": "slow_weighted_lollipop",
+        "n": 5,
+        "k": 3,
+        "x": [
+          0,
+          1,
+          2
+        ],
+        "t": 24011.337314383356
+      }
+    },
+    "stationary_variance_PSD": {
+      "value": -3.3604532429766327e-15,
+      "case": {
+        "graph": "barbell_3_0",
+        "n": 6,
+        "k": 6,
+        "x": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5
+        ],
+        "t": 0.0,
+        "reference": "global_uniform"
+      }
+    },
+    "test_variance_sum": {
+      "value": 0.0,
+      "case": {
+        "graph": "atlas_1",
+        "n": 1,
+        "k": 1,
+        "x": [
+          0
+        ],
+        "t": 0.0,
+        "reference": "global_uniform"
+      }
+    },
+    "product_distance": {
+      "value": -5.679798517591312e-28,
+      "case": {
+        "graph": "atlas_20",
+        "n": 5,
+        "k": 5,
+        "x": [
+          0,
+          1,
+          3,
+          2,
+          4
+        ],
+        "t": 20.0,
+        "reference": "starting_class"
+      }
+    },
+    "stronger_A_profile": {
+      "value": -3.0814879110195774e-33,
+      "case": {
+        "graph": "atlas_23",
+        "n": 5,
+        "k": 2,
+        "x": [
+          3,
+          4
+        ],
+        "t": 0.015,
+        "reference": "starting_class"
+      }
+    },
+    "claimed_profile": {
+      "value": -3.0814879110195774e-33,
+      "case": {
+        "graph": "atlas_23",
+        "n": 5,
+        "k": 2,
+        "x": [
+          3,
+          4
+        ],
+        "t": 0.015,
+        "reference": "starting_class"
+      }
+    },
+    "time_dilated_profile": {
+      "value": 0.0,
+      "case": {
+        "graph": "atlas_1",
+        "n": 1,
+        "k": 1,
+        "x": [
+          0
+        ],
+        "t": 0.0,
+        "reference": "global_uniform"
+      }
+    },
+    "RW_contraction": {
+      "value": -3.108624468950438e-14,
+      "case": {
+        "graph": "atlas_20",
+        "n": 5,
+        "k": 5,
+        "x": [
+          0,
+          1,
+          2,
+          3,
+          4
+        ],
+        "t": 20.0,
+        "reference": "global_uniform"
+      }
+    },
+    "two_law_moment": {
+      "value": 2.955174299697e-12,
+      "case": {
+        "graph": "atlas_18",
+        "n": 4,
+        "k": 4,
+        "x": [
+          3,
+          2,
+          1,
+          0
+        ],
+        "t": 6.666666666666667,
+        "reference": "global_uniform"
+      }
+    }
+  },
+  "maxima": {
+    "kernel_row_sum": {
+      "value": 2.7503777033643928e-11,
+      "case": {
+        "graph": "slow_weighted_lollipop",
+        "n": 5,
+        "k": 3,
+        "t": 24011.337314383356
+      }
+    },
+    "walk_row_sum": {
+      "value": 1.4495071809506044e-11,
+      "case": {
+        "graph": "slow_weighted_lollipop",
+        "n": 5,
+        "k": 1,
+        "t": 24011.337314383356
+      }
+    },
+    "coordinate_marginal": {
+      "value": 8.606032553259979e-12,
+      "case": {
+        "graph": "slow_weighted_lollipop",
+        "n": 5,
+        "k": 3,
+        "x": [
+          0,
+          1,
+          2
+        ],
+        "t": 24011.337314383356
+      }
+    },
+    "mean_gap_identity": {
+      "value": 8.935630013695572e-13,
+      "case": {
+        "graph": "slow_weighted_star",
+        "n": 5,
+        "k": 5,
+        "x": [
+          1,
+          0,
+          2,
+          4,
+          3
+        ],
+        "t": 800.1500468809315,
+        "reference": "global_uniform"
+      }
+    }
+  },
+  "smallest_same_time_TV_ratio": {
+    "value": 0.6666666666666666,
+    "case": {
+      "graph": "atlas_2",
+      "n": 2,
+      "k": 2,
+      "x": [
+        0,
+        1
+      ],
+      "t": 0.0,
+      "reference": "global_uniform"
+    },
+    "dip": 0.5,
+    "drw": 0.75
+  },
+  "graphs": [
+    {
+      "graph": "atlas_1",
+      "n": 1,
+      "edges": [],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 8,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_2",
+      "n": 2,
+      "edges": [],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 64,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_3",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_4",
+      "n": 3,
+      "edges": [],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 240,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_5",
+      "n": 3,
+      "edges": [
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 240,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_6",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_7",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_8",
+      "n": 4,
+      "edges": [],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 1024,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_9",
+      "n": 4,
+      "edges": [
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 1024,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_10",
+      "n": 4,
+      "edges": [
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 1024,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_11",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 1024,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_12",
+      "n": 4,
+      "edges": [
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 1024,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_13",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_14",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_15",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_16",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_17",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_18",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_19",
+      "n": 5,
+      "edges": [],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_20",
+      "n": 5,
+      "edges": [
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_21",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_22",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_23",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_24",
+      "n": 5,
+      "edges": [
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_25",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_26",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_27",
+      "n": 5,
+      "edges": [
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_28",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_29",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_30",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_31",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_32",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_33",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_34",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_35",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_36",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_37",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_38",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_39",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_40",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_41",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_42",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_43",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_44",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_45",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_46",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_47",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_48",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_49",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_50",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_51",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "atlas_52",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "path_2",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "star_2",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "complete_2",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "path_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "star_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "complete_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "cycle_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "path_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "star_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "complete_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "cycle_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "path_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "star_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "complete_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          1,
+          3,
+          "1"
+        ],
+        [
+          1,
+          4,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          2,
+          4,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "cycle_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "lollipop_3_2",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "barbell_2_1",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ],
+        [
+          3,
+          2,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 2.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "barbell_3_0",
+      "n": 6,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ],
+        [
+          3,
+          5,
+          "1"
+        ],
+        [
+          4,
+          5,
+          "1"
+        ]
+      ],
+      "all_k": false,
+      "all_starts": false,
+      "cases": 152,
+      "time_scale": 3.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_path_2",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 0.001,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_star_2",
+      "n": 2,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 32,
+      "time_scale": 1.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_path_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          1,
+          2,
+          "4"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 4.001,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_star_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "10"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 11.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_path_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          1,
+          2,
+          "4"
+        ],
+        [
+          2,
+          3,
+          "9"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 13.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_star_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "10"
+        ],
+        [
+          0,
+          3,
+          "100"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 111.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_path_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          1,
+          2,
+          "4"
+        ],
+        [
+          2,
+          3,
+          "9"
+        ],
+        [
+          3,
+          4,
+          "16"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 25.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_star_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "10"
+        ],
+        [
+          0,
+          3,
+          "100"
+        ],
+        [
+          0,
+          4,
+          "1000"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 1111.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_0",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "1/5"
+        ],
+        [
+          1,
+          2,
+          "9/10"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 1.1,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_1",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "80"
+        ],
+        [
+          0,
+          3,
+          "1/10"
+        ],
+        [
+          1,
+          2,
+          "2/5"
+        ],
+        [
+          1,
+          3,
+          "6000"
+        ],
+        [
+          2,
+          3,
+          "3/50"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 6080.4,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_2",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          0,
+          4,
+          "100"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ],
+        [
+          1,
+          3,
+          "4/5"
+        ],
+        [
+          1,
+          4,
+          "700"
+        ],
+        [
+          2,
+          3,
+          "1/250"
+        ],
+        [
+          3,
+          4,
+          "70"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 870.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_3",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "900"
+        ],
+        [
+          1,
+          2,
+          "1/500"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 900.002,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_4",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "6000"
+        ],
+        [
+          0,
+          3,
+          "100"
+        ],
+        [
+          1,
+          2,
+          "1/50"
+        ],
+        [
+          2,
+          3,
+          "3/100"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 6100.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_5",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "4000"
+        ],
+        [
+          0,
+          3,
+          "6"
+        ],
+        [
+          1,
+          2,
+          "800"
+        ],
+        [
+          1,
+          3,
+          "9/100"
+        ],
+        [
+          2,
+          3,
+          "8"
+        ],
+        [
+          3,
+          4,
+          "1/1000"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 4800.09,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_6",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "900"
+        ],
+        [
+          1,
+          2,
+          "90"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 990.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_7",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          1,
+          2,
+          "9/1000"
+        ],
+        [
+          1,
+          3,
+          "4/5"
+        ],
+        [
+          2,
+          3,
+          "2/5"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 2.809,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_8",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/125"
+        ],
+        [
+          0,
+          2,
+          "3/10"
+        ],
+        [
+          1,
+          2,
+          "700"
+        ],
+        [
+          1,
+          3,
+          "1/1000"
+        ],
+        [
+          2,
+          3,
+          "100"
+        ],
+        [
+          2,
+          4,
+          "4"
+        ],
+        [
+          3,
+          4,
+          "9/10"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 804.3,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_9",
+      "n": 3,
+      "edges": [
+        [
+          0,
+          1,
+          "5000"
+        ],
+        [
+          0,
+          2,
+          "30"
+        ],
+        [
+          1,
+          2,
+          "2"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 120,
+      "time_scale": 5030.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_10",
+      "n": 4,
+      "edges": [
+        [
+          0,
+          1,
+          "50"
+        ],
+        [
+          0,
+          3,
+          "90"
+        ],
+        [
+          1,
+          2,
+          "7/100"
+        ],
+        [
+          1,
+          3,
+          "3/10"
+        ],
+        [
+          2,
+          3,
+          "3/1000"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 512,
+      "time_scale": 140.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "rational_weighted_11",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "3/100"
+        ],
+        [
+          0,
+          3,
+          "1/500"
+        ],
+        [
+          1,
+          2,
+          "20"
+        ],
+        [
+          2,
+          3,
+          "1/200"
+        ],
+        [
+          3,
+          4,
+          "1000"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 1000.007,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_disconnected",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/37"
+        ],
+        [
+          2,
+          3,
+          "17"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 5200,
+      "time_scale": 17.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_lollipop",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          0,
+          2,
+          "3"
+        ],
+        [
+          1,
+          2,
+          "4"
+        ],
+        [
+          2,
+          3,
+          "1/10000"
+        ],
+        [
+          3,
+          4,
+          "8"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 8.0001,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "weighted_barbell",
+      "n": 6,
+      "edges": [
+        [
+          0,
+          1,
+          "2"
+        ],
+        [
+          0,
+          2,
+          "3"
+        ],
+        [
+          1,
+          2,
+          "4"
+        ],
+        [
+          2,
+          3,
+          "1/10000"
+        ],
+        [
+          3,
+          4,
+          "8"
+        ],
+        [
+          3,
+          5,
+          "9"
+        ],
+        [
+          4,
+          5,
+          "10"
+        ]
+      ],
+      "all_k": false,
+      "all_starts": false,
+      "cases": 152,
+      "time_scale": 19.0,
+      "scale_type": "maximum_RW_exit_rate",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "slow_weighted_path",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 0.0012489051565883799,
+      "scale_type": "RW_spectral_gap",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "slow_weighted_star",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1/1000"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          0,
+          3,
+          "1"
+        ],
+        [
+          0,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 0.0012497655957130847,
+      "scale_type": "RW_spectral_gap",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    },
+    {
+      "graph": "slow_weighted_lollipop",
+      "n": 5,
+      "edges": [
+        [
+          0,
+          1,
+          "1"
+        ],
+        [
+          0,
+          2,
+          "1"
+        ],
+        [
+          1,
+          2,
+          "1"
+        ],
+        [
+          2,
+          3,
+          "1/1000"
+        ],
+        [
+          3,
+          4,
+          "1"
+        ]
+      ],
+      "all_k": true,
+      "all_starts": true,
+      "cases": 2600,
+      "time_scale": 0.0008329398624548716,
+      "scale_type": "RW_spectral_gap",
+      "exponential": "long_double_scaled_uniformization",
+      "normalized_times": [
+        0.0,
+        1e-05,
+        0.003,
+        0.03,
+        0.2,
+        1.0,
+        4.0,
+        20.0
+      ]
+    }
+  ],
+  "elapsed_seconds": 675.9738081999967,
+  "script_sha256": "dd7294be331894cf373c11e84e16814fce4847d4112efc228e0cd82bae4bd4ec"
+}

@@ -1,0 +1,124 @@
+{
+  "seed": 961107,
+  "tolerance": 3e-09,
+  "method": "Enumerated state spaces; double precision eigendecomposition, no simulation",
+  "simple_graph_counts": {
+    "2": 1,
+    "3": 4,
+    "4": 38
+  },
+  "weighted_graphs": 24,
+  "cases": 16608,
+  "minima": {
+    "variance_PSD_min_eigenvalue": -9.515188255540439e-13,
+    "stationary_PSD_min_eigenvalue": -3.382649590526079e-15,
+    "witness_variance_slack": 3.851859888774472e-33,
+    "witness_stationary_variance_slack": 1.5407439555097887e-33,
+    "product_Hellinger_slack": 9.244463733058732e-33,
+    "profile_A_slack": 5.551115123125783e-17,
+    "profile_u_slack": 5.551115123125783e-17,
+    "RW_contraction_slack": -4.163336342344337e-17,
+    "profile_C2_slack": 5.551115123125783e-17,
+    "marginal_slack": -5.203615316418109e-13,
+    "two_measure_moment_slack": 1.5132966389856444e-05,
+    "inverse_profile_slack": 1.4901161138336505e-08
+  },
+  "maxima": {
+    "coordinate_marginal_error": 8.275602425555917e-13,
+    "A_decomposition_error": 3.552713678800501e-15,
+    "witness_mean_error": 3.3426594825414213e-12
+  },
+  "worst_same_time_ratio": {
+    "ratio": 0.6666666666666666,
+    "name": "simple_n2_0",
+    "n": 2,
+    "k": 2,
+    "x": [
+      0,
+      1
+    ],
+    "t": 0.0,
+    "dip": 0.5,
+    "drw": 0.75
+  },
+  "two_vertex": [
+    {
+      "t": 0.0,
+      "ip": 0.5,
+      "rw": 0.75,
+      "ip_formula": 0.5,
+      "rw_formula": 0.75,
+      "variance": 0.0,
+      "independent_variance": 0.0
+    },
+    {
+      "t": 1e-05,
+      "ip": 0.4999900000999993,
+      "rw": 0.7499800002999966,
+      "ip_formula": 0.49999000009999933,
+      "rw_formula": 0.7499800002999967,
+      "variance": 0.000159996800043416,
+      "independent_variance": 7.99984000212639e-05
+    },
+    {
+      "t": 0.01,
+      "ip": 0.4900993366533777,
+      "rw": 0.7302966964414586,
+      "ip_formula": 0.4900993366533776,
+      "rw_formula": 0.7302966964414583,
+      "variance": 0.15684224339070774,
+      "independent_variance": 0.07842112169535387
+    },
+    {
+      "t": 0.1,
+      "ip": 0.40936537653899097,
+      "rw": 0.5769453880479007,
+      "ip_formula": 0.4093653765389909,
+      "rw_formula": 0.5769453880479007,
+      "variance": 1.3187198158574422,
+      "independent_variance": 0.6593599079287216
+    },
+    {
+      "t": 0.5,
+      "ip": 0.1839397205857211,
+      "rw": 0.21777354139487431,
+      "ip_formula": 0.18393972058572117,
+      "rw_formula": 0.21777354139487434,
+      "variance": 3.458658867053549,
+      "independent_variance": 1.7293294335267746
+    },
+    {
+      "t": 1.0,
+      "ip": 0.06766764161830632,
+      "rw": 0.0722465513404899,
+      "ip_formula": 0.06766764161830635,
+      "rw_formula": 0.07224655134048989,
+      "variance": 3.926737444445063,
+      "independent_variance": 1.9633687222225316
+    },
+    {
+      "t": 3.0,
+      "ip": 0.0012393760883331606,
+      "rw": 0.001240912141421524,
+      "ip_formula": 0.0012393760883331792,
+      "rw_formula": 0.0012409121414215113,
+      "variance": 3.9999754231505866,
+      "independent_variance": 1.9999877115752933
+    },
+    {
+      "t": 8.0,
+      "ip": 5.626758736720916e-08,
+      "rw": 5.626759053134478e-08,
+      "ip_formula": 5.626758735962956e-08,
+      "rw_formula": 5.626759052567094e-08,
+      "variance": 3.9999999999999494,
+      "independent_variance": 1.9999999999999747
+    }
+  ],
+  "scalar": {
+    "samples": 1000,
+    "min_product_slack": 0.0005483397547965275,
+    "min_moment_slack": 0.00012076321057451538
+  },
+  "passed": true
+}

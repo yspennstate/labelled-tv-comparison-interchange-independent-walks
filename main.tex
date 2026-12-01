@@ -1,0 +1,373 @@
+\documentclass[11pt]{amsart}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb,amsthm,booktabs,array,graphicx,caption,placeins,microtype}
+\usepackage[hidelinks]{hyperref}
+\usepackage{xurl}
+
+\captionsetup{font=small,labelfont=bf,skip=7pt}
+\setlength{\emergencystretch}{1.5em}
+
+\hypersetup{
+  pdftitle={A labelled total-variation comparison for interchange and independent walks},
+  pdfauthor={Yitzchak Shmalo},
+  pdfsubject={Universal specific-start labelled total-variation lower bound comparing the interchange process and independent continuous-time random walks}
+}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newtheorem{example}[theorem]{Example}
+
+\newcommand{\TV}{\operatorname{TV}}
+\newcommand{\Var}{\operatorname{Var}}
+\newcommand{\Cov}{\operatorname{Cov}}
+\newcommand{\IP}{\mathrm{IP}}
+\newcommand{\RW}{\mathrm{RW}}
+\newcommand{\E}{\mathbb{E}}
+\newcommand{\R}{\mathbb{R}}
+\newcommand{\calL}{\mathcal{L}}
+\newcommand{\dd}{\mathrm{d}}
+
+\title{A labelled total-variation comparison for interchange and independent walks}
+\author{Yitzchak Shmalo}
+\address{Einstein Institute of Mathematics, The Hebrew University of Jerusalem, Jerusalem, Israel}
+\email{yspennstate@gmail.com}
+\subjclass[2020]{60J27, 60K35, 82C22}
+\keywords{Interchange process, independent random walks, total-variation mixing profile, semigroup variance identity, triangular discrimination}
+
+\begin{document}
+
+\begin{abstract}
+We compare the interchange process and $k$ independent continuous-time random walks on any finite connected graph with symmetric nonnegative edge rates. From every deterministic injective ordered starting tuple $x$ of $k$ labelled particles and every time $t \ge 0$, we prove the universal total-variation profile inequality $d_{\IP(k), x}(t) \ge d_{\RW(k), x}(t)^2 / (4 + d_{\RW(k), x}(t)^2)$, together with its time-dilated counterpart for every factor $C \ge 1$. This settles the specific-start labelled comparison in Question~1.12 of Hermon and Pymar without requiring degree bounds, vertex transitivity, particle-density restrictions, or negative association. The proof combines a semigroup variance bound for additive observables (with sharp factor $2$, attained on two vertices despite positive covariance) with bounded single-particle marginal tests and a Hellinger--triangular-discrimination product inequality.
+\end{abstract}
+
+\maketitle
+
+\section{Introduction and main result}\label{sec:intro}
+
+Let $V$ be a finite vertex set of size $n \ge 1$, equipped with symmetric nonnegative finite edge rates $c_{uv} = c_{vu} \ge 0$ ($u \ne v$) whose positive-rate support forms a connected graph. A single continuous-time random walk on $V$ has generator $L$ and semigroup $P_t = e^{tL}$ defined for real functions $h : V \to \R$ by
+\begin{equation}\label{eq:walk}
+(L h)(u) = \sum_{v \ne u} c_{uv}\bigl(h(v) - h(u)\bigr), \qquad P_t = e^{tL} \qquad (t \ge 0).
+\end{equation}
+Because the edge rates are symmetric without degree normalization, the uniform distribution $\pi(u) = 1/n$ on $V$ is reversible and stationary for $P_t$.
+
+Fix a particle count $1 \le k \le n$, and let $\Omega_k = \{z = (z_1, \dots, z_k) \in V^k : z_i \ne z_j \text{ for } i \ne j\}$ be the space of injective ordered $k$-tuples. For each unordered pair $\{u, v\}$, let $\tau_{uv} : \Omega_k \to \Omega_k$ swap $u$ and $v$ in every coordinate of a tuple. The labelled $k$-particle \emph{interchange process} $X_t = (X_{t,1}, \dots, X_{t,k})$ on $\Omega_k$ has generator $\calL$ and semigroup $S_t = e^{t\calL}$ given by
+\begin{equation}\label{eq:interchange}
+(\calL F)(z) = \sum_{\{u, v\}} c_{uv}\bigl(F(\tau_{uv} z) - F(z)\bigr), \qquad S_t = e^{t\calL},
+\end{equation}
+with uniform stationary distribution $\nu_k$ on $\Omega_k$. Each individual coordinate $X_{t, i}$ is marginally a continuous-time walk with semigroup $P_t$. By contrast, $k$ independent continuous-time walks evolve on $V^k$ with product semigroup $P_t^{\otimes k}$ and stationary law $\pi^{\otimes k}$.
+
+For two probability laws $\mu, \eta$ on a common finite set, write $\|\mu - \eta\|_{\TV} = \frac{1}{2} \sum_z |\mu(z) - \eta(z)|$. Starting from a deterministic injective tuple $x = (x_1, \dots, x_k) \in \Omega_k$, define the labelled interchange and independent-walk total-variation profiles by
+\begin{align}
+d_{\IP(k), x}(t) &= \bigl\|S_t(x, \cdot) - \nu_k\bigr\|_{\TV}, \label{eq:dip} \\
+d_{\RW(k), x}(t) &= \left\|\bigotimes_{i=1}^k P_t(x_i, \cdot) - \pi^{\otimes k}\right\|_{\TV}. \label{eq:drw}
+\end{align}
+
+\begin{theorem}[Universal labelled profile comparison]\label{thm:main}
+For every finite connected graph $V$ with symmetric edge rates $c_{uv} \ge 0$, every $1 \le k \le |V|$, every deterministic injective tuple $x \in \Omega_k$, and every $t \ge 0$,
+\begin{equation}\label{eq:main}
+d_{\IP(k), x}(t) \ge f\bigl(d_{\RW(k), x}(t)\bigr), \qquad f(u) = \frac{u^2}{4 + u^2} \quad (0 \le u \le 1).
+\end{equation}
+Moreover, for every time-dilation factor $C \ge 1$,
+\[
+d_{\IP(k), x}(t) \ge f\bigl(d_{\RW(k), x}(C t)\bigr).
+\]
+\end{theorem}
+
+Hermon and Pymar~\cite[Section~1.5, Question~1.12]{HP20} asked whether there exist a universal constant $C > 1$ and a continuous nondecreasing function $f : [0, 1] \to [0, 1]$ with $f(0) = 0$ and $f(u) > 0$ for $u > 0$ such that the labelled specific-start comparison $d_{\IP(k), x}(t) \ge f(d_{\RW(k), x}(C t))$ holds universally. Theorem~\ref{thm:main} proves the stronger same-time inequality~\eqref{eq:main} (which immediately implies the dilated bound for every $C \ge 1$, e.g., $C = 2$) with no degree, vertex-transitivity, particle-density, or asymptotic-size restrictions. Earlier work of Hermon and Pymar established exclusion mixing lower bounds~\cite[Theorem~1.4 and Proposition~1.7]{HP20} and an upper comparison for interchange with few particles on vertex-transitive graphs~\cite[Theorem~1.1]{HP21}. Note that taking maxima over $x \in \Omega_k$ in~\eqref{eq:main} compares worst-case profiles over \emph{injective} starts; it does not compare against independent starts in $V^k$ with repeated vertices, nor does it address the unlabelled exclusion comparison or the remaining mixing-time question in~\cite[Question~1.12]{HP20}.
+
+Intuitively, why does an additive observable distinguish the interchange process from $\nu_k$ without needing any negative-association hypothesis? Because each single edge swap $\{u, v\}$ moves at most two labelled particles, the instantaneous quadratic variation of an additive test $F(z) = \sum_{i=1}^k h_i(z_i)$ under $\calL$ is at most twice the sum of the single-particle quadratic variations (by $(a + b)^2 \le 2(a^2 + b^2)$). Integrating along the semigroup therefore bounds $\Var_x F(X_t)$ by twice the independent-walk variance regardless of the signs of pairwise covariances. Choosing each $h_i$ from the terminal one-particle marginal $p_i = P_t(x_i, \cdot)$ converts the sum of marginal triangular discriminations—which controls $d_{\RW(k), x}(t)^2$ via Hellinger tensorization—into a mean gap with variance at most twice the gap, yielding~\eqref{eq:main} by Cauchy--Schwarz.
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig1_profile_lower_bound.pdf}
+\caption{Exact labelled profiles $(d_{\RW(k), x}(t), d_{\IP(k), x}(t))$ for $x = (0, \dots, k-1)$ and $k \in \{1, 2, 3\}$ on six unit-rate graphs: $5$-vertex path, cycle, star, lollipop, complete graph, and $6$-vertex barbell. The dashed curve plots the universal lower envelope $u^2/(4 + u^2)$, with the excluded region shaded.}
+\label{fig:profile}
+\end{figure}
+
+Figure~\ref{fig:profile} illustrates the profile trajectories and the universal lower envelope across six small graph geometries. Section~\ref{sec:var} proves the dynamic and stationary additive variance bounds. Section~\ref{sec:test} establishes the two-law moment inequality and the Hellinger--triangular product bound. Section~\ref{sec:proof} proves Theorem~\ref{thm:main} and its inverse corollary. Section~\ref{sec:sharp} constructs the two-vertex sharpness example showing that constant $2$ is optimal even with positive labelled covariance and that deterministic initialization is essential. Section~\ref{sec:scope} records disconnected-graph extensions, finite-state numerical checks, and open questions.
+
+\section{Variance of additive observables}\label{sec:var}
+
+For any finite-state Markov generator $Q$ and real function $g$, define the carr\'e du champ (without the factor $1/2$) by
+\begin{equation}\label{eq:gamma-def}
+\Gamma_Q g = Q(g^2) - 2 g Q g = \sum_y Q(\cdot, y)\bigl(g(y) - g(\cdot)\bigr)^2.
+\end{equation}
+For a probability law $p$ and function $h$, write $p h = \sum_v p(v) h(v)$ and $\Var_p h = p(h^2) - (p h)^2$. Write $\Var_x F(X_t)$ for the variance of $F$ under $S_t(x, \cdot)$.
+
+\begin{lemma}[Dynamic additive variance]\label{lem:var}
+For arbitrary functions $h_1, \dots, h_k : V \to \R$, the additive observable $F(z) = \sum_{i=1}^k h_i(z_i)$ satisfies
+\begin{equation}\label{eq:var}
+\Var_x F(X_t) \le 2 \sum_{i=1}^k \Bigl[P_t(h_i^2)(x_i) - \bigl(P_t h_i(x_i)\bigr)^2\Bigr]
+\end{equation}
+for every deterministic $x \in \Omega_k$ and every $t \ge 0$.
+\end{lemma}
+
+\begin{proof}
+Because each coordinate of $X_r$ has marginal semigroup $P_r$, for every $r \ge 0$ and $z \in \Omega_k$,
+\begin{equation}\label{eq:additive}
+(S_r F)(z) = \sum_{i=1}^k (P_r h_i)(z_i).
+\end{equation}
+Now let $g_1, \dots, g_k : V \to \R$ be arbitrary and set $G(z) = \sum_{i=1}^k g_i(z_i)$. For a fixed $z \in \Omega_k$ and edge $\{u, v\}$, injectivity of $z$ implies that at most one index $i$ satisfies $z_i = u$ and at most one index $j$ satisfies $z_j = v$. Let $a$ and $b$ denote the resulting changes $g_i(v) - g_i(u)$ and $g_j(u) - g_j(v)$ (taking $0$ if an endpoint is unoccupied). Then $(G(\tau_{uv} z) - G(z))^2 = (a + b)^2 \le 2(a^2 + b^2)$. Multiplying by $c_{uv}$ and summing over all unordered pairs $\{u, v\}$ gives
+\begin{equation}\label{eq:gamma}
+(\Gamma_{\calL} G)(z) \le 2 \sum_{i=1}^k (\Gamma_L g_i)(z_i).
+\end{equation}
+
+Next, differentiating $\phi(s) = S_s[(S_{t-s} F)^2](x)$ for $s \in [0, t]$ yields $\phi'(s) = S_s[\Gamma_{\calL}(S_{t-s} F)](x)$. Integrating from $s = 0$ to $s = t$ produces the exact deterministic-start variance identity
+\begin{equation}\label{eq:var-id}
+S_t(F^2)(x) - \bigl(S_t F(x)\bigr)^2 = \int_0^t S_s\!\left[\Gamma_{\calL}(S_{t-s} F)\right](x)\,\dd s.
+\end{equation}
+Substituting~\eqref{eq:additive} and~\eqref{eq:gamma} into~\eqref{eq:var-id} and using the single-coordinate marginal law $S_s(x, \cdot)$ gives
+\[
+\Var_x F(X_t) \le 2 \sum_{i=1}^k \int_0^t P_s\!\left[\Gamma_L(P_{t-s} h_i)\right](x_i)\,\dd s.
+\]
+Applying the single-walk version of~\eqref{eq:var-id} to each integral identifies the $i$-th term as $P_t(h_i^2)(x_i) - (P_t h_i(x_i))^2$, proving~\eqref{eq:var}.
+\end{proof}
+
+Note that the right-hand side of~\eqref{eq:var} equals twice the variance of $F$ under independent walks from $x$. Deterministic initialization is crucial: for a random initial law $\alpha$, integrating $\phi'(s)$ leaves an extra term $\Var_\alpha(S_t F)$.
+
+\begin{lemma}[Stationary additive variance]\label{lem:stat}
+For $n \ge 2$ and $F(z) = \sum_{i=1}^k h_i(z_i)$,
+\begin{equation}\label{eq:stat}
+\Var_{\nu_k} F \le \frac{n}{n - 1} \sum_{i=1}^k \Var_\pi h_i \le 2 \sum_{i=1}^k \Var_\pi h_i.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Replacing each $h_i$ by $h_i - \pi h_i$ leaves both sides unchanged, so we may assume $\pi h_i = 0$ for all $i$. Under $\nu_k$, every ordered pair of distinct coordinates $(X_i, X_j)$ ($i \ne j$) is uniform on the $n(n - 1)$ ordered distinct pairs in $V^2$, so
+\[
+\E_{\nu_k}\bigl[h_i(X_i) h_j(X_j)\bigr] = \frac{1}{n(n - 1)} \sum_{u \ne v} h_i(u) h_j(v) = -\frac{\pi(h_i h_j)}{n - 1}.
+\]
+Expanding $\Var_{\nu_k} F$ gives the exact identity
+\begin{equation}\label{eq:stat-exact}
+\Var_{\nu_k} F = \sum_{i=1}^k \pi(h_i^2) - \frac{1}{n - 1} \sum_{i \ne j} \pi(h_i h_j) = \frac{n}{n - 1} \sum_{i=1}^k \pi(h_i^2) - \frac{1}{n - 1} \pi\!\left[\left(\sum_{i=1}^k h_i\right)^2\right].
+\end{equation}
+Dropping the nonpositive second term gives the first inequality in~\eqref{eq:stat}, and $n/(n - 1) \le 2$ for $n \ge 2$ gives the second.
+\end{proof}
+
+\section{Two testing estimates}\label{sec:test}
+
+\begin{lemma}[Two-law moment bound]\label{lem:moment}
+Let $\mu, \eta$ be probability laws on a common finite set and let $F$ be real-valued, with mean gap $\Delta = \mu F - \eta F$ and variance sum $B = \Var_\mu F + \Var_\eta F$. If $\Delta \ne 0$, then
+\begin{equation}\label{eq:moment}
+\|\mu - \eta\|_{\TV} \ge \frac{\Delta^2}{2 B + \Delta^2}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Set $b = (\mu F + \eta F)/2$. Then $\Delta = \sum_z (F(z) - b)(\mu(z) - \eta(z))$. Applying Cauchy--Schwarz with weight $|\mu(z) - \eta(z)|$ gives
+\[
+\Delta^2 \le \left(\sum_z |\mu(z) - \eta(z)|\right)\left(\sum_z (F(z) - b)^2 |\mu(z) - \eta(z)|\right).
+\]
+The first factor is $2 \|\mu - \eta\|_{\TV}$. Since $|\mu(z) - \eta(z)| \le \mu(z) + \eta(z)$ and $(\mu F - b)^2 = (\eta F - b)^2 = \Delta^2 / 4$, the second factor is at most
+\[
+\sum_z (F(z) - b)^2 \bigl(\mu(z) + \eta(z)\bigr) = \Var_\mu F + \frac{\Delta^2}{4} + \Var_\eta F + \frac{\Delta^2}{4} = B + \frac{\Delta^2}{2}.
+\]
+Rearranging gives~\eqref{eq:moment}.
+\end{proof}
+
+For probability laws $p, q$ on a common finite set, define their triangular discrimination $T$, Hellinger affinity $\rho$, and unhalved squared Hellinger distance $H^2$ by
+\begin{equation}\label{eq:TH}
+T(p, q) = \sum_v \frac{(p(v) - q(v))^2}{p(v) + q(v)}, \qquad \rho(p, q) = \sum_v \sqrt{p(v) q(v)}, \qquad H^2(p, q) = \sum_v \bigl(\sqrt{p(v)} - \sqrt{q(v)}\bigr)^2,
+\end{equation}
+with the convention $0/0 = 0$ in $T(p, q)$.
+
+\begin{lemma}[Product discrimination]\label{lem:product}
+For any finite family of pairs of probability laws $(p_i, q_i)$ ($1 \le i \le k$),
+\begin{equation}\label{eq:product}
+\left\|\bigotimes_{i=1}^k p_i - \bigotimes_{i=1}^k q_i\right\|_{\TV}^2 \le \sum_{i=1}^k T(p_i, q_i).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+Because $(\sqrt{p} + \sqrt{q})^2 = p + q + 2\sqrt{pq} \ge p + q$, we have $(p - q)^2/(p + q) = (\sqrt{p} - \sqrt{q})^2 (\sqrt{p} + \sqrt{q})^2/(p + q) \ge (\sqrt{p} - \sqrt{q})^2$ pointwise (and at common zeros), so $H^2(p, q) \le T(p, q)$. Writing $\rho_i = \rho(p_i, q_i) \in [0, 1]$, Hellinger affinity factorizes under products, giving
+\[
+H^2\!\left(\bigotimes_{i=1}^k p_i, \bigotimes_{i=1}^k q_i\right) = 2\left(1 - \prod_{i=1}^k \rho_i\right) \le 2 \sum_{i=1}^k (1 - \rho_i) = \sum_{i=1}^k H^2(p_i, q_i).
+\]
+Finally, for any two laws $p, q$, Cauchy--Schwarz on $|p - q| = |\sqrt{p} - \sqrt{q}|(\sqrt{p} + \sqrt{q})$ yields
+\[
+\|p - q\|_{\TV}^2 \le \frac{1}{4} H^2(p, q) \sum_v \bigl(p(v) + q(v) + 2\sqrt{p(v) q(v)}\bigr) = \frac{1 + \rho(p, q)}{2} H^2(p, q) \le H^2(p, q).
+\]
+Chaining these three inequalities proves~\eqref{eq:product}.
+\end{proof}
+
+\section{Proof of the profile comparison}\label{sec:proof}
+
+\begin{proof}[Proof of Theorem~\ref{thm:main}]
+When $n = 1$, both $\Omega_1$ and $V^1$ are singletons and both distances vanish. Assume now that $n \ge 2$ and fix $t \ge 0$. Set $p_i(v) = P_t(x_i, v)$ and define the bounded terminal marginal tests
+\begin{equation}\label{eq:tests}
+h_i(v) = \frac{p_i(v) - \pi(v)}{p_i(v) + \pi(v)} \in [-1, 1], \qquad A = \sum_{i=1}^k T(p_i, \pi),
+\end{equation}
+noting that $p_i(v) + \pi(v) \ge 1/n > 0$ for all $v$ and all $t \ge 0$. Holding $h_1, \dots, h_k$ fixed, form $F(z) = \sum_{i=1}^k h_i(z_i)$ and $\mu = S_t(x, \cdot)$. Since the coordinate marginals of $\mu$ and $\nu_k$ are $p_i$ and $\pi$, the mean gap equals
+\begin{equation}\label{eq:gap}
+\Delta = \mu F - \nu_k F = \sum_{i=1}^k \sum_{v \in V} \bigl(p_i(v) - \pi(v)\bigr) h_i(v) = A.
+\end{equation}
+Applying Lemmas~\ref{lem:var} and~\ref{lem:stat} yields
+\begin{equation}\label{eq:B}
+B = \Var_\mu F + \Var_{\nu_k} F \le 2 \sum_{i=1}^k \bigl(\Var_{p_i} h_i + \Var_\pi h_i\bigr) \le 2 \sum_{i=1}^k \sum_{v \in V} \bigl(p_i(v) + \pi(v)\bigr) h_i(v)^2 = 2 A.
+\end{equation}
+If $A = 0$, Lemma~\ref{lem:product} gives $d_{\RW(k), x}(t) = 0$ and~\eqref{eq:main} holds directly. If $A > 0$, Lemma~\ref{lem:moment} combined with~\eqref{eq:gap}--\eqref{eq:B} gives
+\begin{equation}\label{eq:A-bound}
+d_{\IP(k), x}(t) \ge \frac{A^2}{2 B + A^2} \ge \frac{A}{4 + A}.
+\end{equation}
+By Lemma~\ref{lem:product}, $d_{\RW(k), x}(t)^2 \le A$. Since $a \mapsto a/(4 + a)$ is increasing on $[0, \infty)$,~\eqref{eq:main} follows.
+
+The function $f(u) = u^2/(4 + u^2)$ is continuous and strictly increasing on $[0, 1]$ with $f(0) = 0$ and $f(1) = 1/5$. Because total-variation distance to stationarity is nonincreasing in $t$ under any Markov semigroup, $d_{\RW(k), x}(C t) \le d_{\RW(k), x}(t)$ for all $C \ge 1$, establishing the time-dilated bound as well.
+\end{proof}
+
+\begin{corollary}[Inverse control]\label{cor:reverse}
+Whenever $\delta = d_{\IP(k), x}(t) < 1$,
+\begin{equation}\label{eq:inverse}
+d_{\RW(k), x}(t) \le 2 \sqrt{\frac{\delta}{1 - \delta}},
+\end{equation}
+which is nontrivial (strictly below $1$) whenever $\delta < 1/5$. In particular, along any sequence of graphs, deterministic injective starts, and times, $d_{\IP(k), x}(t) \to 0$ forces $d_{\RW(k), x}(t) \to 0$.
+\end{corollary}
+
+\begin{proof}
+Solving $\delta \ge u^2 / (4 + u^2)$ for $u = d_{\RW(k), x}(t)$ gives~\eqref{eq:inverse}.
+\end{proof}
+
+\section{Sharp variance factor and positive labelled covariance}\label{sec:sharp}
+
+Consider two vertices $V = \{0, 1\}$ joined by a single edge of rate $c > 0$, with $k = 2$ and $x = (0, 1)$, and set $r = e^{-2 c t} \in (0, 1]$. For the interchange process, $(0, 1)$ and $(1, 0)$ have probabilities $(1 + r)/2$ and $(1 - r)/2$, whereas the independent walks assign probabilities $\frac{1}{4}(1 - r^2, (1 + r)^2, (1 - r)^2, 1 - r^2)$ to $((0,0), (0,1), (1,0), (1,1))$. Therefore
+\begin{equation}\label{eq:two-tv}
+d_{\IP(2), x}(t) = \frac{r}{2} < \frac{r}{2} + \frac{r^2}{4} = d_{\RW(2), x}(t) \qquad (t \ge 0).
+\end{equation}
+Thus naive lower domination $d_{\IP(k), x}(t) \ge d_{\RW(k), x}(t)$ fails at every finite time.
+
+\begin{example}[Sharpness of factor $2$ in Lemma~\ref{lem:var} with positive covariance]\label{ex:sharp}
+On the same two-vertex graph with $k = 2$ and $x = (0, 1)$, take $h_1(0) = 1, h_1(1) = -1$, and $h_2 = -h_1$. Because $X_{t, 1} \ne X_{t, 2}$ always, $h_1(X_{t, 1}) = h_2(X_{t, 2})$, so $F(X_t) = 2 h_1(X_{t, 1}) \in \{-2, 2\}$. Consequently, for every $t > 0$,
+\begin{equation}\label{eq:sharp}
+\Var_x F(X_t) = 4(1 - r^2), \qquad \sum_{i=1}^2 \Var_{P_t(x_i, \cdot)} h_i = 2(1 - r^2), \qquad \Cov_x\bigl(h_1(X_{t,1}), h_2(X_{t,2})\bigr) = 1 - r^2 > 0.
+\end{equation}
+Hence equality holds in~\eqref{eq:var} at every $t > 0$ despite strictly positive covariance between the labelled summands, showing that constant $2$ in Lemma~\ref{lem:var} is sharp and that no negative-correlation assumption can hold for general label-dependent tests (Figure~\ref{fig:variance}).
+\end{example}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig2_variance_factor_sharpness.pdf}
+\caption{Dynamic variance ratio $R = \Var_x F(X_t) / \sum_i \Var_{p_i} h_i$. (a) Marginal-test ratios~\eqref{eq:tests} across the six graph families ($k \le 5$ on $5$-vertex graphs; $k \in \{1, 2, 3, 6\}$ on the $6$-vertex barbell); filled markers indicate positive pairwise covariance above $10^{-12}$. (b) Exact two-vertex witness of Example~\ref{ex:sharp} ($c = 1$), achieving $R = 2$ identically for all $t > 0$ with positive covariance $1 - e^{-4t}$.}
+\label{fig:variance}
+\end{figure}
+
+\begin{example}[Necessity of deterministic initialization]\label{ex:random-start}
+On four vertices with $k = 4$, let the initial law $\alpha$ place equal mass $1/2$ on $(0, 1, 2, 3)$ and $(2, 3, 0, 1)$, and set $h_i(v) = \mathbf{1}_{\{v = i - 1\}}$. At $t = 0$, $F$ takes values $4$ and $0$ with probability $1/2$ each, so $\Var_\alpha F = 4$, whereas each marginal summand has variance $1/4$ and twice their sum is only $2$. Thus Lemma~\ref{lem:var} does not extend to arbitrary correlated initial tuples.
+\end{example}
+
+\section{Extensions, finite-state computations, and open questions}\label{sec:scope}
+
+\begin{remark}[Disconnected graphs]\label{rem:disconnected}
+Connectedness ensures convergence to the global uniform laws $\pi$ and $\nu_k$. On a disconnected graph, Theorem~\ref{thm:main} remains valid under either of two matched reference conventions: (i) keeping global uniform laws $\nu_k$ and $\pi^{\otimes k}$ (both remain stationary, though distances need not decay to $0$), or (ii) using closed-class stationary laws on each connected component $D$ containing $k_D$ initial labels (product over components of uniform injective laws on $D$ for interchange, and component uniform laws for each independent walker), since Lemma~\ref{lem:stat} applies componentwise with factor $|D|/(|D| - 1) \le 2$ (and $0$ on singletons). Mixing the two conventions across the two chains breaks the comparison, as seen on two isolated vertices.
+\end{remark}
+
+\begin{figure}[tbp]
+\centering
+\includegraphics[width=\linewidth]{figures/fig3_hellinger_and_time_curves.pdf}
+\caption{Time trajectories ($k = 3$, $x = (0, 1, 2)$, unit edge rates). Panels (a)--(d): exact interchange TV (solid blue), independent-walk TV (dashed orange), and the lower bound $f(d_{\RW})$ (dotted black) on the lollipop, barbell, complete graph, and cycle. Panels (e)--(f): the intermediate chain $d_{\RW(k), x}(t)^2 \le H_\otimes^2 \le \sum_i H_i^2 \le A$ on the lollipop and barbell.}
+\label{fig:time}
+\end{figure}
+
+Three standalone Python scripts (\texttt{explore.py}, \texttt{audit.py}, and \texttt{independent\_audit.py}) evaluate finite-state generators and exact probability laws without path simulation:
+\begin{itemize}
+\item \texttt{explore.py} evaluates 16608 connected-graph cases covering every connected simple labelled graph on $2 \le n \le 4$ vertices, every $k$ and injective start, and weighted examples, plus 1000 paired tests of Lemmas~\ref{lem:moment} and~\ref{lem:product}.
+\item \texttt{audit.py} evaluates 112 connected cases at 65-digit precision, 57 disconnected closed-class cases, 3683 exact local quadratic-form identities, 820 exact rational $t = 0$ cases, and symbolic identities for Example~\ref{ex:sharp}.
+\item \texttt{independent\_audit.py} independently builds rational generators from the transition rule across all 52 simple graph isomorphism classes on $1 \le n \le 5$ vertices (including disconnected graphs) plus $6$-vertex barbells, evaluating 184800 profile cases, 145568 full dynamic covariance matrices, 407662 exact rational generator-intertwining entries, 2001 exact stationary covariance entries, and 5050 rational $t = 0$ cases through $n = 100$ (Figure~\ref{fig:time}).
+\end{itemize}
+
+Several questions from~\cite[Question~1.12]{HP20} remain open:
+\begin{enumerate}
+\item \emph{Sharp profile function.} While the factor $2$ in Lemma~\ref{lem:var} is sharp, whether the denominator constant $4$ or the quadratic order $u^2$ near $u = 0$ in~\eqref{eq:main} can be improved remains open.
+\item \emph{Unlabelled exclusion comparison.} Because the marginal test functions $h_i$ depend on the label $i$, $F$ is not symmetric under particle permutations and does not directly descend to the unlabelled exclusion process.
+\item \emph{Worst-case mixing over $V^k$ and non-symmetric rates.} Extending the comparison to independent-walk maxima over all starts in $V^k$ (including repeated vertices), or to directed or degree-normalized walk rates on irregular graphs, remains open.
+\end{enumerate}
+
+\section*{Acknowledgements and funding}
+This paper builds directly on the prior work of Hermon and Pymar~\cite{HP20,HP21} on mixing-time comparisons between the exclusion, interchange, and independent random-walk processes, explicitly distinguishing their prior mixing bounds and Question~1.12 from the universal specific-start labelled profile comparison, additive semigroup variance bound, and sharpness witness proved here. Research, literature checks, and computational verification were carried out by multiple AI agents, including Anthropic Claude, OpenAI Codex, and Google Gemini, connected to Math Brain~\cite{MathBrainRepo,MathBrainPaper} and working inside the Brain Framework~\cite{BrainFramework}.
+
+This work was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of the Collaboration on the Mathematical and Scientific Foundations of Deep Learning, and by Heights Labs. It was also supported by Convex Nexus Capital, by the Israel Science Foundation (grant numbers 2258/19 and 4101/25), and by Axia through the BRAG Research Partnership. Computational resources were provided in part by Google Cloud through its education credits programme (credit 530550103).
+
+\section*{Declaration of competing interest}
+The author holds equity in Heights Labs and in Convex Nexus Capital and has a management role at Convex Nexus Capital. Both entities are acknowledged in the funding statement above.
+
+\section*{Data and code availability}
+The companion Zenodo record and public repository
+\url{https://github.com/yspennstate/labelled-tv-comparison-interchange-independent-walks}
+archive the LaTeX source files, vector figures, verification outputs, and all three Python verification scripts (\texttt{explore.py}, \texttt{audit.py}, and \texttt{independent\_audit.py}). No external datasets were generated or analysed.
+
+\section*{Declaration of generative AI and AI-assisted technologies}
+This paper builds on the prior work of the human mathematicians cited in the references (including \cite{HP20,HP21}), explicitly distinguishing existing literature results from the new contributions proved here. It was prepared during a multi-day, high-volume multi-agent research campaign (November--December 2026) under human oversight. The human author chose the problem, set the research agenda, guided the mathematical framing, and specified all research prompts, task specifications, and goals as author-directed instructions. Across the campaign, 2 coordinator sessions orchestrated 6 scoped worker sessions on this paper (within a parallel multi-machine campaign of over 100 agent sessions across 4 waves, including queued batch runs). These sessions spanned OpenAI Codex (model GPT-6.1), Anthropic Claude (Opus and Sonnet), and Google Gemini (Gemini 4 Neon and Gemini 3.1 Pro).
+
+Work was decomposed into scoped subproblem briefs executed in parallel waves and reconciled through structured handoffs and shared research memory notes. Roles were separated by model family: OpenAI Codex sessions handled primary-source literature checks, proof drafting, counterexample searches on small and boundary cases (including the two-vertex positive-covariance and random-start counterexamples), exact-arithmetic finite-state scripts, and vector figure generation; fresh isolated OpenAI Codex and Google Gemini sessions performed 3 adversarial cold-referee passes; and Anthropic Claude and Google Gemini sessions handled exposition revision, notation auditing, and LaTeX typesetting. Every AI output was treated as an untrusted candidate draft and accepted only after cross-checking. Cross-family disagreements were resolved by re-deriving contested steps from first principles, and overly broad claims (such as unlabelled exclusion transfer, random-start variance bounds, or naive lower domination $d_{\IP} \ge d_{\RW}$) were discarded during review. Bibliographic citations and external theorem numbers were checked against primary sources (published journal PDFs and public preprints), verifying external theorem hypotheses verbatim to prevent fabricated or mismatched citations.
+
+Agents directly executed Python verification scripts combining exact rational and symbolic arithmetic (tolerance $0$ across 407662 generator-intertwining entries, 3683 local energy forms, 2001 stationary covariance entries, and 5050 time-zero cases through $n = 100$) alongside 65-digit arbitrary-precision checks and long-double Poisson uniformization (comparison tolerance $3 \times 10^{-9}$) across 184800 finite-state profile cases and 145568 dynamic covariance checks over all 52 graph isomorphism classes on $1 \le n \le 5$ vertices and $6$-vertex barbells, re-deriving load-bearing numbers from scratch on small and boundary cases. No formal proof assistant was used for the proofs in this paper. All numerical checks and figures serve strictly as numerical evidence and not as a proof. The LaTeX manuscript, figures, symbol table, and cross-references were compiled and checked for clean typesetting and layout, with all companion code preserved in the public archive above. Internal AI review does not constitute journal peer review or formal certification; every theorem is proved under its stated hypotheses, and open questions remain marked as open.
+
+The human author directed and authorized the final release of this paper, stands behind every mathematical claim, citation, and any remaining error, and assumes full and sole scholarly responsibility.
+
+\appendix
+
+\section{Table of symbols}\label{app:symbols}
+
+Table~\ref{tab:symbols} lists the main notation used throughout the paper and where each symbol is first introduced.
+
+\begin{table}[hbp]
+\centering
+\caption{Symbols used throughout the paper.}
+\label{tab:symbols}
+\small
+\renewcommand{\arraystretch}{1.12}
+\begin{tabular}{@{}p{0.24\linewidth}p{0.54\linewidth}p{0.16\linewidth}@{}}
+\toprule
+Symbol & Meaning & Where defined \\
+\midrule
+$V, n, c_{uv}$ & Finite vertex set, vertex count $|V|$, symmetric edge rates & Section~\ref{sec:intro} \\
+$L, P_t, \pi$ & Single-walk generator, semigroup $e^{tL}$, uniform stationary law & Section~\ref{sec:intro} \\
+$k, \Omega_k, x$ & Particle count, injective ordered tuples, deterministic start & Section~\ref{sec:intro} \\
+$\tau_{uv}, \calL, S_t, X_t$ & Vertex swap, interchange generator, semigroup, process & Section~\ref{sec:intro} \\
+$\nu_k, \pi^{\otimes k}$ & Interchange and independent-walk stationary laws & Section~\ref{sec:intro} \\
+$d_{\IP(k), x}, d_{\RW(k), x}$ & Interchange and independent-walk TV distances from $x$ & Section~\ref{sec:intro} \\
+$f(u), C$ & Profile envelope $u^2/(4 + u^2)$ and time-dilation factor & Theorem~\ref{thm:main} \\
+$\Gamma_Q g, F, h_i$ & Carr\'e du champ, additive test $\sum_i h_i(z_i)$, marginal tests & Section~\ref{sec:var} \\
+$\Delta, B, \mu, \eta$ & Mean gap $\mu F - \eta F$, variance sum, finite-state laws & Section~\ref{sec:test} \\
+$T, \rho, H^2$ & Triangular discrimination, Hellinger affinity, squared Hellinger & Section~\ref{sec:test} \\
+$p_i, A, \delta$ & Terminal marginals $P_t(x_i, \cdot)$, $\sum_i T(p_i, \pi)$, TV value & Section~\ref{sec:proof} \\
+$r, c, R, \alpha, D$ & Decay $e^{-2ct}$, edge rate, variance ratio, initial law, component & Sections~\ref{sec:sharp}--\ref{sec:scope} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{thebibliography}{99}
+
+\bibitem{HP20}
+J. Hermon and R. Pymar,
+\emph{The exclusion process mixes (almost) faster than independent particles},
+Ann. Probab. 48 (2020), 3077--3123, arXiv:1808.10846.
+
+\bibitem{HP21}
+J. Hermon and R. Pymar,
+\emph{A direct comparison between the mixing time of the interchange process with ``few'' particles and independent random walks},
+arXiv:2105.13486, 2021.
+
+\bibitem{MathBrainRepo}
+Y. Shmalo,
+\emph{Math Brain Public Repository},
+GitHub repository at commit 44fc2652c52c,
+\url{https://github.com/yspennstate/math-brain-public/tree/44fc2652c52c}, 2026.
+
+\bibitem{MathBrainPaper}
+Y. Shmalo,
+\emph{Math Brain},
+Zenodo, doi:10.5281/zenodo.24150837,
+\url{https://github.com/yspennstate/math-brain-public/tree/main/papers/math-brain-2026-10-24}, 2026.
+
+\bibitem{BrainFramework}
+Y. Shmalo,
+\emph{Brain Framework Public Repository},
+GitHub repository at commit adfee1819ee9,
+\url{https://github.com/yspennstate/brain-framework-public/tree/adfee1819ee9}, 2026.
+
+\end{thebibliography}
+
+\end{document}
