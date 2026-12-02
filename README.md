@@ -1,6 +1,6 @@
 # A labelled total-variation comparison for interchange and independent walks
 
-**Author:** Yitzchak Shmalo (Einstein Institute of Mathematics, The Hebrew University of Jerusalem)
+**Author:** Yitzchak Shmalo (Einstein Institute of Mathematics and the Rachel and Selim Benin School of Computer Science and Engineering, The Hebrew University of Jerusalem)
 
 ## Summary
 For any finite connected graph with symmetric nonnegative edge rates, any particle count $1 \le k \le n$, every deterministic injective ordered starting tuple $x$, and every $t \ge 0$, we prove that the total-variation distances to stationarity of the labelled interchange process and $k$ independent continuous-time random walks satisfy
